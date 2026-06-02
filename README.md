@@ -89,6 +89,9 @@ work fine via base64 (wire a ComfyUI IMAGE directly).
 
 ## 📝 Changelog
 
+### 0.3.1
+- Updated the default MyteamOne API endpoints to `myteamone.agione.pro`
+
 ### 0.3.0
 - Added **Seedance 2.0 Multi-Reference** node (up to 5 images + ref video + ref audio)
 - Switched all multi-modal nodes to the documented `media[]` payload format

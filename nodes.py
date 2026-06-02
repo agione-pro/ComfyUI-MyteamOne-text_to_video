@@ -30,9 +30,9 @@ MODEL_MAP = {
 RESOLUTIONS = ["480p", "720p", "1080p"]   # Fast does NOT support 1080p
 RATIOS      = ["adaptive", "16:9", "9:16", "1:1", "4:3", "3:4", "21:9"]
 
-DEFAULT_BASE_URL    = "https://zh.agione.co/hyperone/xapi/api/v1"
+DEFAULT_BASE_URL    = "https://myteamone.agione.pro/hyperone/xapi/api/v1"
 DEFAULT_CREATE_PATH = "/videos"
-DEFAULT_POLL_URL    = "https://agione.cc/hyperone/xapi/api/videos/generations/task/{taskid}"
+DEFAULT_POLL_URL    = "https://myteamone.agione.pro/hyperone/xapi/api/videos/generations/task/{taskid}"
 
 _VIDEO_RETURN_TYPE = ("VIDEO",) if HAS_VIDEO_TYPE else ("STRING",)
 _VIDEO_RETURN_NAME = ("video",) if HAS_VIDEO_TYPE else ("video_path",)
@@ -94,7 +94,7 @@ class MyteamOneClientNode:
                 api_key=api_key.strip(),
                 base_url=base_url,
                 create_path=create_path,
-                poll_path_template=poll_path,
+                poll_path=poll_path,
             ),
         )
 

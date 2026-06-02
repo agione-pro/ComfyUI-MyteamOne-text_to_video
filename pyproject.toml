@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-myteamone"
 description = "ComfyUI nodes for ByteDance Seedance 2.0 video generation via the MyteamOne API — text/image/video to video, plus multi-modal reference."
-version = "0.3.0"
+version = "0.3.1"
 license = { file = "LICENSE" }
 readme = "README.md"
 requires-python = ">=3.10"
